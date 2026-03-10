@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chiroyli Sayt</title>
+    <style>
+        /* Reset va umumiy uslublar */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #f0f8ff, #e6e6fa);
+            color: #333;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            background-color: #4b6cb7;
+            color: white;
+            padding: 20px;
+            text-align: center;
+            font-size: 2rem;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background-color: #3b5998;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 15px 20px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            background-color: #2d4373;
+        }
+
+        main {
+            flex: 1;
+            padding: 40px 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+        }
+
+        main h2 {
+            margin-bottom: 20px;
+            color: #4b6cb7;
+        }
+
+        button {
+            padding: 10px 20px;
+            background-color: #4b6cb7;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.3s;
+        }
+
+        button:hover {
+            background-color: #3b5998;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #4b6cb7;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        Mening Chiroyli Saytim
+    </header>
+
+    <nav>
+        <a href="#">Bosh sahifa</a>
+        <a href="#">Haqida</a>
+        <a href="#">Kontakt</a>
+    </nav>
+
+    <main>
+        <h2>Salom, bu sayt JS bilan ishlaydi!</h2>
+        <p id="demo">Quyidagi tugmani bosing:</p>
+        <button onclick="showMessage()">Tugmani bosing</button>
+    </main>
+
+    <footer>
+        &copy; 2026 Salom Sayti
+    </footer>
+
+    <script>
+        // Har qanday JS versiyasida ishlaydi
+        function showMessage() {
+            const demo = document.getElementById('demo');
+            demo.textContent = "Siz tugmani bosdingiz! 🎉";
+            demo.style.color = "#e63946";
+        }
+    </script>
+</body>
+</html>
